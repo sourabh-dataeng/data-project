@@ -1,2 +1,2 @@
 # data-project
-This is projrct related to data extraction
+This is project related to data extraction
